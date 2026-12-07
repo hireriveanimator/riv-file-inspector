@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>.riv File Inspector: list artboards, state machines and View Models | Rive</title>
+  <meta name="description" content="Free .riv file inspector. Drop in a Rive file to see its artboards, state machines, View Models, properties and enums. Runs in your browser, nothing is uploaded." />
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 960px; margin: 32px auto; padding: 0 16px; color: #1b1b1f; }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    .lead { color: #555; margin-top: 0; }
+    .row { display: flex; gap: 24px; flex-wrap: wrap; align-items: flex-start; }
+    canvas { width: 400px; height: 400px; max-width: 100%; border: 1px solid #ddd; border-radius: 8px; background: #fafafa; }
+    pre { flex: 1; min-width: 280px; white-space: pre-wrap; font-size: 13px; background: #f5f5f7; padding: 16px; border-radius: 8px; margin: 0; }
+    input[type=file] { margin: 16px 0; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #eee; color: #555; font-size: 14px; }
+    a { color: #5b3df5; }
+  </style>
+</head>
+<body>
+  <h1>.riv File Inspector</h1>
+  <p class="lead">Pick a Rive .riv file to list its artboards, state machines, View Models, properties and enums. Everything runs in your browser and nothing is uploaded.</p>
+
+  <input type="file" id="file" accept=".riv" />
+
+  <div class="row">
+    <canvas id="canvas"></canvas>
+    <pre id="out">Pick a .riv file…</pre>
+  </div>
+
+  <footer>
+    How it works: <a href="https://dev.to/hireriveanimator/whats-inside-a-riv-file-inspect-artboards-state-machines-and-view-models-in-js-197h" target="_blank" rel="noopener">What's Inside a .riv File?</a>
+    · Source on <a href="https://github.com/hireriveanimator/riv-file-inspector" target="_blank" rel="noopener">GitHub</a><br />
+    Made by Maxim Tincu, Rive animator. Need a Rive mascot, logo or UI animation with a clean developer handoff?
+    <a href="https://hireriveanimator.com/" target="_blank" rel="noopener">hireriveanimator.com</a>
+  </footer>
+
+  <script src="https://unpkg.com/@rive-app/webgl2@2.57.1"></script>
+  <script src="inspector.js"></script>
+</body>
+</html>
